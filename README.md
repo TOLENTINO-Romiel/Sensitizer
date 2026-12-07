@@ -11,16 +11,6 @@ An IoT-based automated liquid dispenser using an Arduino Pro Mini and ESP-01S fo
 - Offline event logging and synchronization
 - Web dashboard with event history and CSV export
 
-## Repository Contents
-
-| Folder | Description |
-| --- | --- |
-| `ProMiniComplete/` | Main Arduino firmware and sensor libraries |
-| `EspComplete/` | ESP-01S firmware and Wi-Fi communication |
-| `InitializeStorage/` | LittleFS storage initialization |
-| `server/` | Web interface, API, and database update |
-| `tests/` | Software tests |
-
 ## Setup
 
 1. Install Arduino IDE, AVR and ESP8266 board packages, and ArduinoJson 6.21.5.
@@ -34,11 +24,4 @@ See [START_HERE.md](START_HERE.md) for detailed setup and [VALIDATION.md](VALIDA
 ## Web Interface
 
 https://sensitizer.tech
-
-## Notes
-
-- The server files require the existing base application; they are not a standalone installation.
-- Private credentials are excluded. Do not commit populated secret files.
-- The revised ESP firmware with external ArduinoJson has not been recompiled or hardware-tested.
-- Hardware design files are excluded.
 
